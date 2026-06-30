@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Posh HealthClub</title>
+  <meta name="description" content="Get in touch with Posh HealthClub. Visit us at Posh Gym or Posh 2.0, call us, WhatsApp, or fill out our contact form." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-logo">POSH <span>HEALTH</span>CLUB</div>
+  <div class="loader-bar"></div>
+</div>
+
+<nav class="navbar scrolled" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">POSH <span>HC</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gyms.html">Our Gyms</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="membership.html" class="btn btn-primary" id="nav-join-btn">Join Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="gyms.html">Our Gyms</a>
+  <a href="membership.html">Membership</a>
+  <a href="contact.html" class="active">Contact</a>
+  <a href="membership.html" class="btn btn-primary" style="text-align:center;justify-content:center;">Join Now</a>
+</div>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-enter">
+      <span class="section-label">Get In Touch</span>
+      <div class="divider"></div>
+      <h1 class="section-title">Contact <span>Us</span></h1>
+      <p class="section-sub">We'd love to hear from you. Visit, call, WhatsApp, or drop us a message.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT GRID ──────────────────────────────────────── -->
+<section class="section" id="contact" style="padding-top:0;">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Contact Form -->
+      <div data-aos="fade-right">
+        <div class="contact-form">
+          <h2 class="form-title">Send a <span style="color:var(--primary);">Message</span></h2>
+          <p class="form-sub">We'll get back to you within 2 hours during gym hours.</p>
+
+          <form id="contact-form" style="display:flex;flex-direction:column;gap:1rem;">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" placeholder="Rahul Sharma" required />
+              </div>
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" placeholder="+91 78400 02261" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" placeholder="rahul@email.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-gym">Interested In</label>
+              <select id="contact-gym">
+                <option value="">Select a gym or enquiry type</option>
+                <option>Posh Gym – Membership</option>
+                <option>Posh 2.0 – Membership</option>
+                <option>Personal Training Session</option>
+                <option>Free Trial Visit</option>
+                <option>CrossFit Classes</option>
+                <option>HIIT Studio</option>
+                <option>Group Classes</option>
+                <option>General Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" placeholder="Tell us about your fitness goals or any questions you have..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="contact-submit-btn" style="justify-content:center;">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="contact-info-section" data-aos="fade-left">
+
+        <!-- Posh Gym Card -->
+        <div class="contact-card">
+          <h3><i class="fas fa-dumbbell"></i> Posh Gym</h3>
+          <a class="contact-detail" href="tel:+917840002261" id="posh-phone-link">
+            <i class="fas fa-phone"></i> +91 78400 02261
+          </a>
+          <a class="contact-detail" href="https://wa.me/917840002261" target="_blank" id="posh-wa-link">
+            <i class="fab fa-whatsapp"></i> WhatsApp Us
+          </a>
+          <a class="contact-detail" href="mailto:info@poshhealthclub.com" id="posh-email-link">
+            <i class="fas fa-envelope"></i> info@poshhealthclub.com
+          </a>
+          <div class="contact-detail">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>SCO-52, 53, Old Judicial Complex, Civil Line Road, near Axis Bank, Sector 15, Gurugram, Haryana 122001</span>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Sat: 5:00 AM – 11:00 PM<br>Sunday: 7:00 AM – 3:00 PM</span>
+          </div>
+          <div style="display:flex;gap:0.75rem;margin-top:1rem;flex-wrap:wrap;">
+            <a href="tel:+917840002261" class="btn btn-primary" style="flex:1;justify-content:center;font-size:0.85rem;" id="posh-call-btn">
+              <i class="fas fa-phone"></i> Call
+            </a>
+            <a href="https://wa.me/917840002261?text=Hi!%20I'm%20interested%20in%20Posh%20Gym." class="btn btn-dark" style="flex:1;justify-content:center;font-size:0.85rem;" id="posh-whatsapp-btn" target="_blank">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Posh 2.0 Card -->
+        <div class="contact-card">
+          <h3><i class="fas fa-fire"></i> Posh 2.0</h3>
+          <a class="contact-detail" href="tel:+917840002261" id="posh2-phone-link">
+            <i class="fas fa-phone"></i> +91 78400 02261
+          </a>
+          <a class="contact-detail" href="https://wa.me/917840002261" target="_blank" id="posh2-wa-link">
+            <i class="fab fa-whatsapp"></i> WhatsApp Us
+          </a>
+          <a class="contact-detail" href="mailto:info@poshhealthclub.com" id="posh2-email-link">
+            <i class="fas fa-envelope"></i> info@poshhealthclub.com
+          </a>
+          <div class="contact-detail">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>SCO-11, 12, HUDA Market, Sector 15, Gurugram, Haryana 122001</span>
+          </div>
+          <div class="contact-detail">
+            <i class="fas fa-clock"></i>
+            <span>Mon–Sat: 5:00 AM – 11:00 PM<br>Sunday: 7:00 AM – 3:00 PM</span>
+          </div>
+          <div style="display:flex;gap:0.75rem;margin-top:1rem;flex-wrap:wrap;">
+            <a href="tel:+917840002261" class="btn btn-primary" style="flex:1;justify-content:center;font-size:0.85rem;" id="posh2-call-btn">
+              <i class="fas fa-phone"></i> Call
+            </a>
+            <a href="https://wa.me/917840002261?text=Hi!%20I'm%20interested%20in%20Posh%202.0." class="btn btn-dark" style="flex:1;justify-content:center;font-size:0.85rem;" id="posh2-whatsapp-btn" target="_blank">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- General Info Card -->
+        <div class="contact-card">
+          <h3><i class="fas fa-envelope"></i> General Enquiries</h3>
+          <a class="contact-detail" href="mailto:info@poshhealthclub.com" id="gen-email-link">
+            <i class="fas fa-envelope"></i> info@poshhealthclub.com
+          </a>
+          <a class="contact-detail" href="https://instagram.com" target="_blank" id="instagram-link">
+            <i class="fab fa-instagram"></i> @PoshHealthClub
+          </a>
+          <a class="contact-detail" href="https://facebook.com" target="_blank" id="facebook-link">
+            <i class="fab fa-facebook-f"></i> Posh HealthClub
+          </a>
+          <div class="contact-detail">
+            <i class="fas fa-reply"></i>
+            <span>We respond within 2 hours<br>during gym operating hours</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ─── GOOGLE MAPS ──────────────────────────── -->
+    <div class="maps-grid" data-aos="fade-up" style="margin-top:3rem;">
+      <div class="map-card">
+        <div class="map-card-header">
+          <h4>🏋️ Posh Gym</h4>
+          <p>Old Judicial Complex, Sector 15</p>
+        </div>
+        <iframe
+          src="https://maps.google.com/maps?q=Posh%20Health%20Club%20Old%20Judicial%20Complex%20Sector%2015%20Gurgaon&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen loading="lazy" title="Posh Gym Location Map">
+        </iframe>
+      </div>
+      <div class="map-card">
+        <div class="map-card-header">
+          <h4>🔥 Posh 2.0</h4>
+          <p>HUDA Market, Sector 15</p>
+        </div>
+        <iframe
+          src="https://maps.google.com/maps?q=Posh%20Health%20Club%20HUDA%20Market%20Sector%2015%20Gurgaon&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          allowfullscreen loading="lazy" title="Posh 2.0 Location Map">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── TIMINGS SECTION ───────────────────────────────────── -->
+<section class="section" style="padding-top:0;" id="timings">
+  <div class="container">
+    <div class="text-center" data-aos="fade-up">
+      <span class="section-label">Hours</span>
+      <div class="divider"></div>
+      <h2 class="section-title">Gym <span>Hours</span></h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;max-width:700px;margin:0 auto;" data-aos="fade-up">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem;text-align:center;">
+        <i class="fas fa-calendar-week" style="font-size:2.5rem;color:var(--primary);margin-bottom:1rem;display:block;"></i>
+        <h3 style="font-size:1rem;color:var(--text-muted);margin-bottom:0.5rem;letter-spacing:0.05em;text-transform:uppercase;">Monday – Saturday</h3>
+        <p style="font-family:var(--font-head);font-size:2.2rem;color:var(--primary);">5 AM – 11 PM</p>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem;text-align:center;">
+        <i class="fas fa-sun" style="font-size:2.5rem;color:var(--primary);margin-bottom:1rem;display:block;"></i>
+        <h3 style="font-size:1rem;color:var(--text-muted);margin-bottom:0.5rem;letter-spacing:0.05em;text-transform:uppercase;">Sunday</h3>
+        <p style="font-family:var(--font-head);font-size:2.2rem;color:var(--primary);">7 AM – 3 PM</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FAQ ───────────────────────────────────────────────── -->
+<section class="section" style="background:var(--card);border-top:1px solid var(--border);padding-top:5rem;" id="faq">
+  <div class="container">
+    <div class="text-center" data-aos="fade-up">
+      <span class="section-label">FAQ</span>
+      <div class="divider"></div>
+      <h2 class="section-title">Common <span>Questions</span></h2>
+    </div>
+
+    <div class="faq-list" data-aos="fade-up">
+      <div class="faq-item">
+        <div class="faq-question" id="faq-c1">
+          <span>Which membership should I choose?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>If you're focused on classic strength training and bodybuilding, Posh Gym is your arena. For premium imported machines, CrossFit, HIIT, group classes, and steam recovery, Posh 2.0 is the upgrade. Our team can help guide you — just walk in or contact us!</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" id="faq-c2">
+          <span>Is there a personal trainer available?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Yes! Both Posh Gym and Posh 2.0 have certified personal trainers. Sessions can be booked separately or included in premium membership packages. Contact us to check availability.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" id="faq-c3">
+          <span>Is free parking available?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Yes! Complimentary parking for both two-wheelers and four-wheelers is available at both locations.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" id="faq-c4">
+          <span>Can I freeze my membership?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Members on 6-month or 12-month plans can freeze for up to 30 days per year in case of medical emergencies or travel. Reach out to our front desk or WhatsApp us to request a freeze.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" id="faq-c5">
+          <span>Do you offer a free trial session?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Absolutely! We offer a free 1-day trial at either location. Bring a valid ID, complete a quick assessment, and experience the Posh difference with no commitment required.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" id="faq-c6">
+          <span>How do I join Posh HealthClub?</span>
+          <i class="fas fa-plus"></i>
+        </div>
+        <div class="faq-answer">
+          <p>Simply walk into either location during gym hours with a valid ID and passport-sized photo. You can also WhatsApp us or fill out the contact form above and our team will assist you with joining.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ───────────────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container">
+    <span class="section-label" data-aos="fade-up">Start Today</span>
+    <div class="divider" data-aos="fade-up"></div>
+    <h2 class="cta-title" data-aos="fade-up">Your <span style="color:var(--primary);">Transformation</span> Awaits</h2>
+    <p class="cta-sub" data-aos="fade-up">Walk in, WhatsApp us, or call — we're ready to welcome you to the Posh family.</p>
+    <div class="flex-center" style="gap:1rem;flex-wrap:wrap;" data-aos="fade-up">
+      <a href="tel:+917840002261" class="btn btn-primary" id="contact-call-btn" style="font-size:1rem;padding:1rem 2.5rem;">
+        <i class="fas fa-phone"></i> Call Posh Gym
+      </a>
+      <a href="tel:+917840002261" class="btn btn-outline" id="contact-call-btn2" style="font-size:1rem;padding:1rem 2.5rem;">
+        <i class="fas fa-phone"></i> Call Posh 2.0
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">POSH <span>HEALTH</span>CLUB</div>
+        <p>Two premium fitness destinations built for champions. Experience the finest training equipment, certified coaches, and a community that pushes you beyond limits.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="gyms.html">Our Gyms</a></li>
+        <li><a href="membership.html">Membership</a></li><li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Our Gyms</h4><ul>
+        <li><a href="gyms.html">Posh Gym</a></li>
+        <li><a href="gyms.html">Posh 2.0</a></li>
+        <li><a href="membership.html">Pricing Plans</a></li>
+        <li><a href="index.html#bmi">BMI Calculator</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4>
+        <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Posh Gym: SCO-52, 53, Old Judicial Complex, Sector 15, Gurugram<br>Posh 2.0: SCO-11, 12, HUDA Market, Sector 15, Gurugram</span></div>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+91 78400 02261</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>info@poshhealthclub.com</span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 5 AM – 11 PM<br>Sunday: 7 AM – 3 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>Posh HealthClub</span>. All rights reserved. | Built with passion for fitness.</p>
+      <p style="color:var(--text-muted);">Privacy Policy · Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/917840002261?text=Hi%20Posh%20HealthClub!%20I'd%20like%20to%20know%20more." 
+   class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<div class="sticky-join">
+  <a href="tel:+917840002261" class="btn btn-primary" id="mobile-sticky-join" style="width:100%;justify-content:center;">
+    <i class="fas fa-phone"></i> Call Now – +91 78400 02261
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

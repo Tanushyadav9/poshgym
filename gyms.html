@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Gyms | Posh HealthClub</title>
+  <meta name="description" content="Explore Posh Gym and Posh 2.0 – two premium fitness locations with world-class equipment, certified trainers, CrossFit, HIIT, and steam recovery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ─── LOADER ───────────────────────────────────────────── -->
+<div class="loader" id="loader">
+  <div class="loader-logo">POSH <span>HEALTH</span>CLUB</div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- ─── NAVBAR ───────────────────────────────────────────── -->
+<nav class="navbar scrolled" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">POSH <span>HC</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gyms.html" class="active">Our Gyms</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="membership.html" class="btn btn-primary" id="nav-join-btn">Join Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="gyms.html" class="active">Our Gyms</a>
+  <a href="membership.html">Membership</a>
+  <a href="contact.html">Contact</a>
+  <a href="membership.html" class="btn btn-primary" style="text-align:center;justify-content:center;">Join Now</a>
+</div>
+
+<!-- ─── PAGE HERO ─────────────────────────────────────────── -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-enter">
+      <span class="section-label">Premium Locations</span>
+      <div class="divider"></div>
+      <h1 class="section-title">Our <span>Gyms</span></h1>
+      <p class="section-sub">Choose your training arena. Two distinct worlds — one mission: your peak performance.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── GYM TOGGLE ───────────────────────────────────────── -->
+<section class="section" style="padding-top:0;" id="gyms">
+  <div class="container">
+
+    <div class="gym-toggle-wrapper" data-aos="fade-up">
+      <div class="gym-toggle">
+        <button class="toggle-btn active" data-target="panel-posh" id="toggle-posh">🏋️ Posh Gym</button>
+        <button class="toggle-btn" data-target="panel-posh2" id="toggle-posh2">🔥 Posh 2.0</button>
+      </div>
+    </div>
+
+    <!-- ─── POSH GYM PANEL ─────────────────────── -->
+    <div class="gym-panel active" id="panel-posh">
+
+      <div class="gym-hero" data-aos="fade-up">
+        <img src="assets/images/posh-gym.png" alt="Posh Gym classic bodybuilding interior" />
+        <div class="gym-hero-text">
+          <span class="location-tag">Classic</span>
+          <h2>Posh Gym</h2>
+          <p>Where iron meets ambition</p>
+        </div>
+      </div>
+
+      <div class="gym-content-grid">
+        <!-- Features -->
+        <div data-aos="fade-right">
+          <span class="section-label">Facilities</span>
+          <h2 style="font-size:2rem;margin-bottom:1.5rem;">What We <span style="color:var(--primary);">Offer</span></h2>
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+              <div class="feature-info">
+                <h4>Heavy Strength Equipment</h4>
+                <p>Full range of free weights, barbells, and power racks for serious strength training</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-running"></i></div>
+              <div class="feature-info">
+                <h4>Functional Training Zone</h4>
+                <p>Cables, pulleys, and functional training equipment for athletic development</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-heartbeat"></i></div>
+              <div class="feature-info">
+                <h4>Cardio Area</h4>
+                <p>Treadmills, ellipticals, stationary bikes, and rowing machines</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-user-tie"></i></div>
+              <div class="feature-info">
+                <h4>Personal Training</h4>
+                <p>One-on-one certified trainer sessions tailored to your goals</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-door-open"></i></div>
+              <div class="feature-info">
+                <h4>Locker Rooms</h4>
+                <p>Secure, clean locker rooms with shower facilities for members</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery -->
+        <div data-aos="fade-left">
+          <span class="section-label">Gallery</span>
+          <h2 style="font-size:2rem;margin-bottom:1.5rem;">Inside <span style="color:var(--primary);">Posh Gym</span></h2>
+          <div class="gallery-slider">
+            <div class="gallery-track">
+              <div class="gallery-slide"><img src="assets/images/posh-gym.png" alt="Posh Gym weights area" /></div>
+              <div class="gallery-slide"><img src="assets/images/hero.png" alt="Posh Gym equipment" /></div>
+              <div class="gallery-slide"><img src="assets/images/stretching.png" alt="Stretching area" /></div>
+            </div>
+            <div class="gallery-nav">
+              <button data-gallery-prev id="posh-gallery-prev"><i class="fas fa-chevron-left"></i></button>
+              <button data-gallery-next id="posh-gallery-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Facilities Icons -->
+      <div data-aos="fade-up" style="margin-bottom:3rem;">
+        <h3 style="text-align:center;font-size:1.8rem;margin-bottom:2rem;">All <span style="color:var(--primary);">Facilities</span></h3>
+        <div class="facilities-grid">
+          <div class="facility-item"><i class="fas fa-snowflake"></i><span>AC Gym</span></div>
+          <div class="facility-item"><i class="fas fa-wifi"></i><span>Free WiFi</span></div>
+          <div class="facility-item"><i class="fas fa-car"></i><span>Parking</span></div>
+          <div class="facility-item"><i class="fas fa-user-tie"></i><span>PT Available</span></div>
+          <div class="facility-item"><i class="fas fa-heartbeat"></i><span>Cardio Zone</span></div>
+          <div class="facility-item"><i class="fas fa-shower"></i><span>Shower</span></div>
+          <div class="facility-item"><i class="fas fa-lock"></i><span>Lockers</span></div>
+          <div class="facility-item"><i class="fas fa-dumbbell"></i><span>Free Weights</span></div>
+          <div class="facility-item"><i class="fas fa-first-aid"></i><span>First Aid</span></div>
+          <div class="facility-item"><i class="fas fa-music"></i><span>Sound System</span></div>
+        </div>
+      </div>
+
+      <!-- Map & Info -->
+      <div class="gym-map-section" data-aos="fade-up">
+        <div class="gym-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Posh%20Health%20Club%20Old%20Judicial%20Complex%20Sector%2015%20Gurgaon&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen loading="lazy" title="Posh Gym Location">
+          </iframe>
+        </div>
+        <div class="gym-info-card">
+          <h3 style="font-family:var(--font-head);font-size:1.5rem;margin-bottom:1.5rem;">Posh Gym <span style="color:var(--primary);">Info</span></h3>
+          <div class="gym-info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h5>Address</h5>
+              <p>SCO-52, 53, Old Judicial Complex, Civil Line Road, near Axis Bank, Sector 15, Gurugram, Haryana 122001</p>
+            </div>
+          </div>
+          <div class="gym-info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h5>Phone</h5>
+              <p><a href="tel:+917840002261" style="color:var(--primary);">+91 78400 02261</a></p>
+            </div>
+          </div>
+          <div class="gym-info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h5>Timings</h5>
+              <p>Mon–Sat: 5:00 AM – 11:00 PM<br>Sunday: 7:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+          <div class="gym-info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h5>Email</h5>
+              <p><a href="mailto:info@poshhealthclub.com" style="color:var(--primary);">info@poshhealthclub.com</a></p>
+            </div>
+          </div>
+          <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+            <a href="tel:+917840002261" class="btn btn-primary" style="flex:1;justify-content:center;" id="posh-call-btn">
+              <i class="fas fa-phone"></i> Call Now
+            </a>
+            <a href="https://wa.me/917840002261" class="btn btn-dark" style="flex:1;justify-content:center;" id="posh-whatsapp-btn" target="_blank">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END POSH GYM PANEL -->
+
+    <!-- ─── POSH 2.0 PANEL ─────────────────────── -->
+    <div class="gym-panel" id="panel-posh2">
+
+      <div class="gym-hero" data-aos="fade-up">
+        <img src="assets/images/posh2.png" alt="Posh 2.0 premium modern gym interior" />
+        <div class="gym-hero-text">
+          <span class="location-tag" style="background:#fff;color:#000;">Premium</span>
+          <h2>Posh 2.0</h2>
+          <p>The future of fitness is here</p>
+        </div>
+      </div>
+
+      <div class="gym-content-grid">
+        <!-- Features -->
+        <div data-aos="fade-right">
+          <span class="section-label">Facilities</span>
+          <h2 style="font-size:2rem;margin-bottom:1.5rem;">What We <span style="color:var(--primary);">Offer</span></h2>
+          <div class="feature-list">
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-robot"></i></div>
+              <div class="feature-info">
+                <h4>Latest Imported Machines</h4>
+                <p>State-of-the-art equipment imported from world-leading manufacturers</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-fire"></i></div>
+              <div class="feature-info">
+                <h4>CrossFit Zone</h4>
+                <p>Full CrossFit rig with Olympic lifting platforms, ropes, and more</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+              <div class="feature-info">
+                <h4>HIIT Studio</h4>
+                <p>Dedicated high-intensity studio with scheduled group classes daily</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-users"></i></div>
+              <div class="feature-info">
+                <h4>Group Classes</h4>
+                <p>Zumba, yoga, spinning, and more — included in premium memberships</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon"><i class="fas fa-hot-tub"></i></div>
+              <div class="feature-info">
+                <h4>Steam & Recovery</h4>
+                <p>Premium steam room for post-workout muscle recovery and relaxation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gallery -->
+        <div data-aos="fade-left">
+          <span class="section-label">Gallery</span>
+          <h2 style="font-size:2rem;margin-bottom:1.5rem;">Inside <span style="color:var(--primary);">Posh 2.0</span></h2>
+          <div class="gallery-slider">
+            <div class="gallery-track">
+              <div class="gallery-slide"><img src="assets/images/posh2.png" alt="Posh 2.0 main floor" /></div>
+              <div class="gallery-slide"><img src="assets/images/hero.png" alt="CrossFit zone" /></div>
+              <div class="gallery-slide"><img src="assets/images/stretching.png" alt="Stretching area" /></div>
+            </div>
+            <div class="gallery-nav">
+              <button data-gallery-prev id="posh2-gallery-prev"><i class="fas fa-chevron-left"></i></button>
+              <button data-gallery-next id="posh2-gallery-next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Facilities Icons -->
+      <div data-aos="fade-up" style="margin-bottom:3rem;">
+        <h3 style="text-align:center;font-size:1.8rem;margin-bottom:2rem;">All <span style="color:var(--primary);">Facilities</span></h3>
+        <div class="facilities-grid">
+          <div class="facility-item"><i class="fas fa-snowflake"></i><span>AC Gym</span></div>
+          <div class="facility-item"><i class="fas fa-wifi"></i><span>Free WiFi</span></div>
+          <div class="facility-item"><i class="fas fa-car"></i><span>Parking</span></div>
+          <div class="facility-item"><i class="fas fa-fire"></i><span>CrossFit</span></div>
+          <div class="facility-item"><i class="fas fa-bolt"></i><span>HIIT Studio</span></div>
+          <div class="facility-item"><i class="fas fa-shower"></i><span>Shower</span></div>
+          <div class="facility-item"><i class="fas fa-lock"></i><span>Lockers</span></div>
+          <div class="facility-item"><i class="fas fa-hot-tub"></i><span>Steam Room</span></div>
+          <div class="facility-item"><i class="fas fa-apple-alt"></i><span>Nutrition</span></div>
+          <div class="facility-item"><i class="fas fa-users"></i><span>Group Classes</span></div>
+        </div>
+      </div>
+
+      <!-- Map & Info -->
+      <div class="gym-map-section" data-aos="fade-up">
+        <div class="gym-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Posh%20Health%20Club%20HUDA%20Market%20Sector%2015%20Gurgaon&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen loading="lazy" title="Posh 2.0 Location">
+          </iframe>
+        </div>
+        <div class="gym-info-card">
+          <h3 style="font-family:var(--font-head);font-size:1.5rem;margin-bottom:1.5rem;">Posh 2.0 <span style="color:var(--primary);">Info</span></h3>
+          <div class="gym-info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h5>Address</h5>
+              <p>SCO-11, 12, HUDA Market, Sector 15, Gurugram, Haryana 122001</p>
+            </div>
+          </div>
+          <div class="gym-info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h5>Phone</h5>
+              <p><a href="tel:+917840002261" style="color:var(--primary);">+91 78400 02261</a></p>
+            </div>
+          </div>
+          <div class="gym-info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h5>Timings</h5>
+              <p>Mon–Sat: 5:00 AM – 11:00 PM<br>Sunday: 7:00 AM – 3:00 PM</p>
+            </div>
+          </div>
+          <div class="gym-info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h5>Email</h5>
+              <p><a href="mailto:info@poshhealthclub.com" style="color:var(--primary);">info@poshhealthclub.com</a></p>
+            </div>
+          </div>
+          <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+            <a href="tel:+917840002261" class="btn btn-primary" style="flex:1;justify-content:center;" id="posh2-call-btn">
+              <i class="fas fa-phone"></i> Call Now
+            </a>
+            <a href="https://wa.me/917840002261" class="btn btn-dark" style="flex:1;justify-content:center;" id="posh2-whatsapp-btn" target="_blank">
+              <i class="fab fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- END POSH 2.0 PANEL -->
+
+  </div>
+</section>
+
+<!-- ─── JOIN CTA ───────────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container">
+    <span class="section-label" data-aos="fade-up">Ready?</span>
+    <div class="divider" data-aos="fade-up"></div>
+    <h2 class="cta-title" data-aos="fade-up">Pick Your <span style="color:var(--primary);">Arena</span></h2>
+    <p class="cta-sub" data-aos="fade-up">Both locations. One goal. Your transformation starts today.</p>
+    <div class="flex-center" style="gap:1rem;flex-wrap:wrap;" data-aos="fade-up">
+      <a href="membership.html" class="btn btn-primary" id="gyms-join-btn" style="font-size:1rem;padding:1rem 2.5rem;">
+        <i class="fas fa-bolt"></i> View Membership Plans
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">POSH <span>HEALTH</span>CLUB</div>
+        <p>Two premium fitness destinations built for champions. Experience the finest training equipment, certified coaches, and a community that pushes you beyond limits.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gyms.html">Our Gyms</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Our Gyms</h4>
+        <ul>
+          <li><a href="gyms.html">Posh Gym</a></li>
+          <li><a href="gyms.html">Posh 2.0</a></li>
+          <li><a href="membership.html">Pricing Plans</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+91 78400 02261</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>info@poshhealthclub.com</span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 5 AM – 11 PM<br>Sunday: 7 AM – 3 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>Posh HealthClub</span>. All rights reserved.</p>
+      <p style="color:var(--text-muted);">Privacy Policy · Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/917840002261?text=Hi%20Posh%20HealthClub!" class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<div class="sticky-join">
+  <a href="membership.html" class="btn btn-primary" id="mobile-sticky-join" style="width:100%;justify-content:center;font-size:1rem;">
+    <i class="fas fa-bolt"></i> Join Now
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+  // Open correct panel based on URL parameter
+  const params = new URLSearchParams(window.location.search);
+  const gym = params.get('gym');
+  if (gym === 'posh2') {
+    document.getElementById('toggle-posh').click();
+    setTimeout(() => document.getElementById('toggle-posh2').click(), 100);
+  }
+</script>
+</body>
+</html>

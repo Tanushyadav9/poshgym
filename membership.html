@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership Plans | Posh HealthClub</title>
+  <meta name="description" content="Choose your Posh HealthClub membership plan. Flexible monthly, quarterly, and annual plans for Posh Gym and Posh 2.0 with premium benefits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    .mem-panel { display: none; }
+    .mem-panel.active-panel { display: grid; }
+
+    .compare-table { width:100%; border-collapse:collapse; margin-top:2.5rem; }
+    .compare-table th, .compare-table td { padding:1rem 1.25rem; text-align:left; font-size:0.88rem; border-bottom:1px solid var(--border); }
+    .compare-table th { background:var(--card); color:var(--text-muted); font-weight:600; letter-spacing:0.05em; text-transform:uppercase; font-size:0.75rem; }
+    .compare-table td:first-child { color:var(--text-muted); }
+    .compare-table td i.fa-check { color:var(--primary); }
+    .compare-table td i.fa-times { color:rgba(255,255,255,0.2); }
+    .compare-table tr:hover td { background:rgba(255,212,0,0.03); }
+  </style>
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <div class="loader-logo">POSH <span>HEALTH</span>CLUB</div>
+  <div class="loader-bar"></div>
+</div>
+
+<nav class="navbar scrolled" id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">POSH <span>HC</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gyms.html">Our Gyms</a></li>
+        <li><a href="membership.html" class="active">Membership</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="membership.html" class="btn btn-primary" id="nav-join-btn">Join Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="gyms.html">Our Gyms</a>
+  <a href="membership.html" class="active">Membership</a>
+  <a href="contact.html">Contact</a>
+  <a href="#plans" class="btn btn-primary" style="text-align:center;justify-content:center;">View Plans</a>
+</div>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-enter">
+      <span class="section-label">Pricing</span>
+      <div class="divider"></div>
+      <h1 class="section-title">Membership <span>Plans</span></h1>
+      <p class="section-sub">Flexible, affordable plans for every goal. No hidden fees. Pure value.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PLANS SECTION ────────────────────────────────────── -->
+<section class="section" id="plans" style="padding-top:0;">
+  <div class="container">
+
+    <!-- Tabs -->
+    <div class="membership-tabs" data-aos="fade-up">
+      <button class="mem-tab active" data-tab="tab-posh" id="tab-btn-posh">🏋️ Posh Gym</button>
+      <button class="mem-tab" data-tab="tab-posh2" id="tab-btn-posh2">🔥 Posh 2.0</button>
+    </div>
+
+    <!-- ── POSH GYM PLANS ─────────────────────── -->
+    <div class="membership-grid mem-panel active-panel" id="tab-posh" data-aos="fade-up">
+
+      <div class="plan-card">
+        <div class="plan-duration">1 Month</div>
+        <div class="plan-price"><sup>₹</sup>1,999</div>
+        <div class="plan-period">per month · billed monthly</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Cardio Zone</li>
+          <li><i class="fas fa-check-circle"></i> Weight Training</li>
+          <li><i class="fas fa-check-circle"></i> Locker Access</li>
+          <li><i class="fas fa-check-circle"></i> Trainer Support</li>
+          <li><i class="fas fa-check-circle"></i> Free WiFi</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" id="posh-plan-1m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-duration">3 Months</div>
+        <div class="plan-price"><sup>₹</sup>4,999</div>
+        <div class="plan-period">₹1,666/month · save 17%</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Cardio Zone</li>
+          <li><i class="fas fa-check-circle"></i> Weight Training</li>
+          <li><i class="fas fa-check-circle"></i> Locker Access</li>
+          <li><i class="fas fa-check-circle"></i> Trainer Support</li>
+          <li><i class="fas fa-check-circle"></i> 1 PT Session/month</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" id="posh-plan-3m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="plan-card featured">
+        <div class="plan-badge">Best Value</div>
+        <div class="plan-duration">6 Months</div>
+        <div class="plan-price"><sup>₹</sup>8,999</div>
+        <div class="plan-period">₹1,499/month · save 25%</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Cardio Zone</li>
+          <li><i class="fas fa-check-circle"></i> Weight Training</li>
+          <li><i class="fas fa-check-circle"></i> Locker Access</li>
+          <li><i class="fas fa-check-circle"></i> Trainer Support</li>
+          <li><i class="fas fa-check-circle"></i> 2 PT Sessions/month</li>
+          <li><i class="fas fa-check-circle"></i> Membership Freeze</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary" id="posh-plan-6m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-duration">12 Months</div>
+        <div class="plan-price"><sup>₹</sup>14,999</div>
+        <div class="plan-period">₹1,249/month · save 37%</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Cardio Zone</li>
+          <li><i class="fas fa-check-circle"></i> Weight Training</li>
+          <li><i class="fas fa-check-circle"></i> Locker Access</li>
+          <li><i class="fas fa-check-circle"></i> Trainer Support</li>
+          <li><i class="fas fa-check-circle"></i> 4 PT Sessions/month</li>
+          <li><i class="fas fa-check-circle"></i> Membership Freeze</li>
+          <li><i class="fas fa-check-circle"></i> Diet Consultation</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" id="posh-plan-12m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- ── POSH 2.0 PLANS ─────────────────────── -->
+    <div class="membership-grid mem-panel" id="tab-posh2" data-aos="fade-up">
+
+      <div class="plan-card">
+        <div class="plan-duration">1 Month</div>
+        <div class="plan-price"><sup>₹</sup>2,999</div>
+        <div class="plan-period">per month · billed monthly</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Premium Equipment</li>
+          <li><i class="fas fa-check-circle"></i> CrossFit Zone</li>
+          <li><i class="fas fa-check-circle"></i> HIIT Classes</li>
+          <li><i class="fas fa-check-circle"></i> Locker Access</li>
+          <li><i class="fas fa-check-circle"></i> Trainer Support</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" id="posh2-plan-1m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-duration">3 Months</div>
+        <div class="plan-price"><sup>₹</sup>7,999</div>
+        <div class="plan-period">₹2,666/month · save 11%</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Premium Equipment</li>
+          <li><i class="fas fa-check-circle"></i> CrossFit Zone</li>
+          <li><i class="fas fa-check-circle"></i> HIIT Classes</li>
+          <li><i class="fas fa-check-circle"></i> Steam Access</li>
+          <li><i class="fas fa-check-circle"></i> 1 PT Session/month</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" id="posh2-plan-3m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="plan-card featured">
+        <div class="plan-badge">Best Value</div>
+        <div class="plan-duration">6 Months</div>
+        <div class="plan-price"><sup>₹</sup>13,999</div>
+        <div class="plan-period">₹2,333/month · save 22%</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Premium Equipment</li>
+          <li><i class="fas fa-check-circle"></i> CrossFit Zone</li>
+          <li><i class="fas fa-check-circle"></i> HIIT Classes</li>
+          <li><i class="fas fa-check-circle"></i> Steam Access</li>
+          <li><i class="fas fa-check-circle"></i> 2 PT Sessions/month</li>
+          <li><i class="fas fa-check-circle"></i> Nutrition Guidance</li>
+          <li><i class="fas fa-check-circle"></i> Membership Freeze</li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary" id="posh2-plan-6m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-duration">12 Months</div>
+        <div class="plan-price"><sup>₹</sup>22,999</div>
+        <div class="plan-period">₹1,916/month · save 36%</div>
+        <ul class="plan-features">
+          <li><i class="fas fa-check-circle"></i> Unlimited Gym Access</li>
+          <li><i class="fas fa-check-circle"></i> Premium Equipment</li>
+          <li><i class="fas fa-check-circle"></i> CrossFit Zone</li>
+          <li><i class="fas fa-check-circle"></i> HIIT + Group Classes</li>
+          <li><i class="fas fa-check-circle"></i> Steam Access</li>
+          <li><i class="fas fa-check-circle"></i> 4 PT Sessions/month</li>
+          <li><i class="fas fa-check-circle"></i> Nutrition Guidance</li>
+          <li><i class="fas fa-check-circle"></i> Membership Freeze</li>
+          <li><i class="fas fa-check-circle"></i> Body Composition Analysis</li>
+        </ul>
+        <a href="contact.html" class="btn btn-outline" id="posh2-plan-12m" style="width:100%;justify-content:center;">
+          Join Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ─── COMPARISON TABLE ──────────────────────────────────── -->
+<section class="section" style="padding-top:0;">
+  <div class="container">
+    <div class="text-center" data-aos="fade-up">
+      <span class="section-label">Compare</span>
+      <div class="divider"></div>
+      <h2 class="section-title">Posh Gym vs <span>Posh 2.0</span></h2>
+      <p class="section-sub">See which location fits your training style and goals.</p>
+    </div>
+
+    <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;" data-aos="fade-up">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th><i class="fas fa-dumbbell" style="color:var(--primary);"></i> Posh Gym</th>
+            <th><i class="fas fa-fire" style="color:var(--primary);"></i> Posh 2.0</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Free Weights & Barbells</td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Cardio Equipment</td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Personal Training</td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Locker & Shower</td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Imported Premium Machines</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>CrossFit Zone</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>HIIT Studio</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Group Classes</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Steam Room</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Nutrition Guidance</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Body Composition Analysis</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
+          <tr><td>Starting Price</td><td style="color:var(--primary);font-weight:600;">₹1,999/month</td><td style="color:var(--primary);font-weight:600;">₹2,999/month</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BENEFITS ─────────────────────────────────────────── -->
+<section class="section" style="padding-top:0;" id="benefits">
+  <div class="container">
+    <div class="benefits-section" data-aos="fade-up">
+      <div class="text-center" style="margin-bottom:2rem;">
+        <h2 class="section-title">Every Plan <span>Includes</span></h2>
+        <p style="color:var(--text-muted);">All Posh memberships come with these core benefits, regardless of plan.</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <i class="fas fa-infinity"></i>
+          <div>
+            <h4>Unlimited Access</h4>
+            <p>Train as many times as you want. No daily limits, no restrictions.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <i class="fas fa-snowflake"></i>
+          <div>
+            <h4>Air-Conditioned Gym</h4>
+            <p>Train in comfort all year round with our climate-controlled facilities.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <i class="fas fa-wifi"></i>
+          <div>
+            <h4>Free High-Speed WiFi</h4>
+            <p>Stay connected during your workout. Stream your favourite fitness content.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <i class="fas fa-car"></i>
+          <div>
+            <h4>Free Parking</h4>
+            <p>Ample two-wheeler and four-wheeler parking at both locations.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <i class="fas fa-headset"></i>
+          <div>
+            <h4>24/7 Support</h4>
+            <p>WhatsApp us any time for queries, scheduling, or membership help.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <i class="fas fa-shield-alt"></i>
+          <div>
+            <h4>Safe & Hygienic</h4>
+            <p>Professional cleaning after every session. Your health is our priority.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ───────────────────────────────────────────────── -->
+<section class="cta-section">
+  <div class="container">
+    <span class="section-label" data-aos="fade-up">Get Started</span>
+    <div class="divider" data-aos="fade-up"></div>
+    <h2 class="cta-title" data-aos="fade-up">Ready to <span style="color:var(--primary);">Transform?</span></h2>
+    <p class="cta-sub" data-aos="fade-up">Walk in for a FREE 1-day trial. No commitment required.</p>
+    <div class="flex-center" style="gap:1rem;flex-wrap:wrap;" data-aos="fade-up">
+      <a href="contact.html" class="btn btn-primary" id="mem-contact-btn" style="font-size:1rem;padding:1rem 2.5rem;">
+        <i class="fas fa-phone"></i> Contact Us
+      </a>
+      <a href="https://wa.me/917840002261" class="btn btn-outline" id="mem-whatsapp-btn" target="_blank" style="font-size:1rem;padding:1rem 2.5rem;">
+        <i class="fab fa-whatsapp"></i> WhatsApp Us
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">POSH <span>HEALTH</span>CLUB</div>
+        <p>Two premium fitness destinations built for champions.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul>
+        <li><a href="index.html">Home</a></li><li><a href="gyms.html">Our Gyms</a></li>
+        <li><a href="membership.html">Membership</a></li><li><a href="contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Plans</h4><ul>
+        <li><a href="#tab-posh">Posh Gym Plans</a></li><li><a href="#tab-posh2">Posh 2.0 Plans</a></li>
+        <li><a href="#benefits">All Benefits</a></li>
+      </ul></div>
+      <div class="footer-col"><h4>Contact</h4>
+        <div class="footer-contact-item"><i class="fas fa-phone"></i><span>+91 78400 02261</span></div>
+        <div class="footer-contact-item"><i class="fas fa-envelope"></i><span>info@poshhealthclub.com</span></div>
+        <div class="footer-contact-item"><i class="fas fa-clock"></i><span>Mon–Sat: 5 AM – 11 PM<br>Sunday: 7 AM – 3 PM</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>Posh HealthClub</span>. All rights reserved.</p>
+      <p style="color:var(--text-muted);">Privacy Policy · Terms of Service</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/917840002261" class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+<div class="sticky-join">
+  <a href="contact.html" class="btn btn-primary" id="mobile-sticky-join" style="width:100%;justify-content:center;">
+    <i class="fas fa-bolt"></i> Join Now – Walk In for Free Trial
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
